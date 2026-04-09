@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>8 HUNTER - The Tarot Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1 class="glitch-title">8 HUNTER</h1>
+            <p class="subtitle">การเดินทางเพื่อค้นหาตัวตนที่แท้จริง</p>
+        </header>
+
+        <main id="quiz-section">
+            <div class="progress-container">
+                <span id="step-text">คำถามที่ 1 จาก 10</span>
+                <div class="progress-bar">
+                    <div id="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="question-box">
+                <h2 id="question-text">Loading...</h2>
+                
+                <div class="scale-container">
+                    <div class="scale-label label-agree">ฉันเห็นด้วย</div>
+                    <div class="circles-wrapper" id="scale-buttons">
+                        </div>
+                    <div class="scale-label label-disagree">ฉันไม่เห็นด้วย</div>
+                </div>
+            </div>
+
+            <div class="nav-buttons">
+                <button id="btn-prev" class="btn-nav hidden">ย้อนกลับ</button>
+                <button id="btn-next" class="btn-nav" disabled>ต่อไป</button>
+            </div>
+        </main>
+
+        <section id="result-section" class="hidden">
+            <div class="tarot-card">
+                <h3 class="card-intro">ไพ่ประจำตัวคุณคือ</h3>
+                <h1 id="hunter-name" class="hunter-glow">Loading...</h1>
+                <p id="hunter-desc">...</p>
+            </div>
+            <button id="btn-restart" class="btn-outline">เริ่มต้นการเดินทางใหม่</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
